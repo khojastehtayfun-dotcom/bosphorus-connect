@@ -61,10 +61,9 @@ export default function Impressum() {
         <section className="mt-10">
           <h2 className="text-lg font-semibold">Tätigkeit</h2>
           <p className="mt-3 text-[#334155] leading-relaxed">
-            Private Arbeitsvermittlung sowie damit verbundene Dienstleistungen. Die private
-            Arbeitsvermittlung ist in Deutschland erlaubnisfrei. Eine Erlaubnis zur
-            Arbeitnehmerüberlassung nach dem AÜG besteht nicht und ist für die angebotenen
-            Leistungen nicht erforderlich.
+            Arbeitsvermittlung im Sinne des § 296 SGB III. Diese Vermittlungstätigkeit ist in
+            Deutschland erlaubnisfrei. Eine Erlaubnis zur Arbeitnehmerüberlassung nach dem AÜG
+            besteht nicht und ist nicht erforderlich, da keine Arbeitnehmerüberlassung erbracht wird.
           </p>
         </section>
 
@@ -89,8 +88,8 @@ export default function Impressum() {
           <h2 className="text-lg font-semibold">Streitbeilegung</h2>
           <p className="mt-3 text-[#334155] leading-relaxed">
             Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer
-            Verbraucherschlichtungsstelle teilzunehmen. Unsere Leistungen richten sich
-            ausschließlich an Unternehmen.
+            Verbraucherschlichtungsstelle teilzunehmen. Unsere Leistungen richten sich ausschließlich
+            an Unternehmen.
           </p>
         </section>
 
